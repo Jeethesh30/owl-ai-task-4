@@ -1,0 +1,27 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Flask API",
+			"type": "shell",
+			"command": "c:/Users/Jeethesh Tm/Downloads/owlaitask4/.venv/Scripts/python.exe",
+			"args": [
+				"app.py"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		},
+		{
+			"label": "Run Flask API",
+			"type": "shell",
+			"command": "c:/Users/Jeethesh Tm/Downloads/owlaitask4/.venv/Scripts/python.exe",
+			"args": [
+				"app.py"
+			],
+			"isBackground": false,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}
